@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>City temperature comparison</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><p class="eyebrow">WEATHER DATA PIPELINE</p><h1>Compare city temperatures</h1><p>Explore hourly temperatures across Nagpur, Mumbai, Delhi, and Bengaluru. All times are in IST.</p></header>
+<section class="controls" aria-label="Comparison filters">
+<fieldset><legend>Cities</legend><div id="cities"></div></fieldset>
+<label>Date <select id="day" aria-label="Date"></select></label>
+<label>Hour (IST) <select id="hour" aria-label="Hour (IST)"></select></label>
+<button id="refresh" type="button">Refresh data</button>
+</section>
+<p id="status" role="status"></p>
+<section id="cards" aria-label="Temperatures at selected hour" class="cards"></section>
+<section class="panel"><h2>Hourly temperatures</h2><p id="caption"></p><svg hidden id="chart" viewBox="0 0 780 320" role="img" aria-labelledby="chart-title"></svg>
+<details><summary>Show hourly data table</summary><div class="table-wrap"><table id="table"></table></div></details></section>
+<footer>Hourly 2 m temperature estimates from <a href="https://open-meteo.com/en/docs">Open-Meteo</a>. The pipeline’s Excel and air quality reports use OpenWeather.</footer>
+</main>
+<script src="app.js" defer></script>
+</html>
+
+
