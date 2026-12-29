@@ -1,5 +1,7 @@
 # Weather Data Pipeline
 
+**Live demo:** [Open the Weather Dashboard](https://weather-data-pipeline-dashboard.vercel.app/)
+
 Collect current weather and current and historical air quality for Nagpur, Mumbai, and Delhi. The workflow preserves the OpenWeather responses, cleans and combines records using Pandas, and exports an Excel report with openpyxl and two Matplotlib charts.
 
 ## Run on Windows
